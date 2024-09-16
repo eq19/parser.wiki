@@ -168,7 +168,7 @@ The path plan assume that a symmetric distribution of prime numbers with equal a
 Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
 ```
 
-[![Euler's identity](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
+![ckm-angles-n](https://github.com/eq19/maps/assets/8466209/d9cf0e77-97be-4372-a8b2-5428719bc3e1)
 
 The result should be a massive neutrinos that bring ***7 more parameters*** (3 [CKM](https://en.wikipedia.org/wiki/Cabibbo%E2%80%93Kobayashi%E2%80%93Maskawa_matrix) and 4 [PMNS](https://en.wikipedia.org/wiki/PMNS_matrix)) for a total of _[26 parameters](https://www.eq19.com/multiplication/15.html#parity-order)_ out of `11+26=37` symmetry.
 
