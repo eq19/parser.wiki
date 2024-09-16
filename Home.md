@@ -2,8 +2,6 @@
 
 We are going to assign prime identity as a ***standard model*** that attempts to stimulate a quantum field model called ***[eQuantum](https://github.com/eq19)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
 
-{% include list.liquid all=true %}
-
 This presentation was inspired by [theoretical works](https://github.com/eq19/maps/files/13468466/OU1938-Y1.1.pdf) from _[Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)_ who in 1935 had predicted the existence of _[mesons as the carrier particles](https://en.wikipedia.org/wiki/Meson)_ of strong nuclear force.
 
 ## Addition Zones
@@ -172,13 +170,13 @@ Euler's identity is considered to be an exemplar of deep mathematical beauty as 
 
 [![Euler's identity](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
 
-The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
+The result should be a massive neutrinos that bring ***7 more parameters*** (3 [CKM](https://en.wikipedia.org/wiki/Cabibbo%E2%80%93Kobayashi%E2%80%93Maskawa_matrix) and 4 [PMNS](https://en.wikipedia.org/wiki/PMNS_matrix)) for a total of _[26 parameters](https://www.eq19.com/multiplication/15.html#parity-order)_ out of `11+26=37` symmetry.
 
 ```tip
 {{ site.github.latest_release.body }}
 ```
 
-[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/exponentiation/#parsering-structure)
+[![CKM vs PMNS Matrix](https://github.com/eq19/maps/assets/8466209/44758746-c069-4fb6-a2e9-8574d2d63b29)](https://www.eq19.com/identition/span12/#the-11-dimensions)
 
 Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
 
