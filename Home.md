@@ -140,17 +140,20 @@ The Riemann zeta function has the trivial zeros at -2, -4, -6, ... (the poles of
 
 [![zeta function](https://user-images.githubusercontent.com/8466209/219720444-e5ba30ac-e000-4c85-8678-186676b93d2b.png)](https://primes.utm.edu/notes/rh.html)
 
-If both of the above statements are true then mathematically this Riemann Hypothesis is proven to be incorrect because it only applies to certain cases or limitations. So first of all the basis of the Riemann Hypothesis has to be considered.
+Unlike the strong and electromagnetic forces, the intermediary particles of the weak interaction, the W+, the W-, and the Z0 have rather large masses.
 
-```warning
-The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the functional equations. _([Riemann Zeta - pdf](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/EZeta.pdf))_
+```note
+A key aspect of the theory is the explanation of why three out of four of the intermediary particles of the electroweak force are massive. Illustration of two weak reactions.
+- The left panel shows beta decay while the middle panel shows how electron antineutrinos can be detected by conversion to a positron.
+- The right panel shows how W- emission works according to the quark model, ***resulting in the conversion of a down quark to an up quark and the resulting transformation of a neutron into a proton***.
+
+The real reason for the apparent weakness of the weak force is the large mass of the intermediary particles. As we have seen, large mass translates into short range for a virtual particle at low momentum transfers. _([libre texts.org](https://phys.libretexts.org/Bookshelves/University_Physics/Radically_Modern_Introductory_Physics_Text_II_(Raymond)/20%3A_The_Standard_Model/20.03%3A_The_Electroweak_Theory))_
 ```
 
-[![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://en.wikipedia.org/wiki/Riemann_hypothesis)
+[![Beta decay](https://github.com/eq19/maps/assets/8466209/e4a41d26-7ffd-43f2-9ff8-fc3abfe4247c)
+](https://opg.optica.org/oe/fulltext.cfm?uri=oe-27-20-28350&id=420769)
 
-On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
-
-Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
+This short range is what causes the weak force to appear weak for momentum transfers much less than the masses of the W and Z particles. 
 
 ## Identition Zones
 
