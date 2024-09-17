@@ -138,7 +138,7 @@ This Euler formula represents the distribution of a group of numbers that are po
 The Riemann zeta function has the trivial zeros at -2, -4, -6, ... (the poles of gamma(s/2)).  Using the Euler product (with the functional equation) it is easy to show that all the other zeros are in the critical strip of non-real complex numbers with 0 < Re(s) < 1, and that they are symmetric about the critical line Re(s)=1/2. The unproved Riemann hypothesis is that all of the nontrivial zeros are actually on the critical line _([primes.utm.edu](https://primes.utm.edu/notes/rh.html))_.
 ```
 
-[![zeta function](https://user-images.githubusercontent.com/8466209/219720444-e5ba30ac-e000-4c85-8678-186676b93d2b.png)](https://primes.utm.edu/notes/rh.html)
+![w-boson-kaon-w-and-z-bosons-weak-interaction-meson-standard-model-feynman-diagram-elementary-particle-pion-boson](https://github.com/eq19/maps/assets/8466209/fa4275d6-a5b8-4951-b012-9c86534ce23f)
 
 Unlike the strong and electromagnetic forces, the intermediary particles of the weak interaction, the W+, the W-, and the Z0 have rather large masses.
 
@@ -163,7 +163,7 @@ _[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and
 The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://www.eq19.com/multiplication/12.html#entrypoint-of-momentum-spin-3)_ the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
 ```
 
-![w-boson-kaon-w-and-z-bosons-weak-interaction-meson-standard-model-feynman-diagram-elementary-particle-pion-boson](https://github.com/eq19/maps/assets/8466209/fa4275d6-a5b8-4951-b012-9c86534ce23f)
+![1-neutrino-oscillation-l](https://github.com/eq19/maps/assets/8466209/8216ea51-eebd-4b25-82c2-b4f11e9ecc3e)
 
 The path plan assume that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** is able to determine the distribution of primes in a given number space. This assumption finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
 
