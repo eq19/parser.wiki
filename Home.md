@@ -1,6 +1,8 @@
 ## The Pairwise Disjoint
 
-{% include list.liquid all=true %}
+```tip
+{{ site.github.latest_release.body }}
+```
 
 ## Mobius Strip
 
